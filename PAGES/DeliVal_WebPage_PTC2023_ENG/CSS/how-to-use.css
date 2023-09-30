@@ -1,0 +1,547 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Ysabeau+Infant:wght@100&display=swap');
+/* KINDA BOLD 'POPPINS'*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,1000&family=Ysabeau+Infant:wght@100&display=swap');
+/* FOR TITLE*/
+@import url('https://fonts.googleapis.com/css2?family=Raleway&display=swap');
+/* FOR PARAGRAPHS*/
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 164, 36, 1%20' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+} 
+
+.navbar-toggler{
+    border-color: #ffa424;
+}
+
+nav {
+    font-family: poppins;
+    background-color: #593e67;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: '';
+    border-radius: 25px;
+    height: 3px;
+    width: 0;
+    background: linear-gradient(to right, #83a4d4, #b6fbff);
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    transition-duration: 0.5s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+#MainPicHowToUse {
+    max-height: 100vh ;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.7)), url('../IMG/how-to-useIMG.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+h1 {
+    font-family: poppins;
+    font-size: 2rem;
+}
+
+h2 {
+    font-family: poppins;
+    font-size: 20px;
+}
+
+p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.2rem;
+}
+
+/* DOWNLOAD CONTENT (USER MANUAL AND SYSTEM)*/
+.donwload-content {
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+    box-shadow: 0px 8px 14px 1px rgba(0, 0, 0, 0.28);
+    border-radius: 8px;
+    transition-duration: 0.6s;
+}
+
+.fa-download , .fa-book{
+    font-size: 3rem;
+}
+
+.donwload-content::after {
+    content: "";
+    width: 0px;
+    height: 0px;
+    background: #8f94fb; 
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transition: all 0.5s ease;
+}
+
+
+.donwload-content:hover::after {
+    width: 100%;
+    height: 100%;
+    background: #4e54c8; 
+    background: -webkit-linear-gradient(to right, #8f94fb, #4e54c8); 
+    background: linear-gradient(to right, #8f94fb, #4e54c8); 
+    z-index: -1;
+    transition-duration: 0.6s;        
+}
+
+.donwload-content:hover i,
+.donwload-content:hover h2 {
+    color: white;
+    transition-delay: 0.2s;
+    transition-duration: 0.6s;
+}
+
+.donwload-content:hover
+{
+    transform: translateY(-3%);
+    transition-duration: 0.6s;
+}
+
+.btnDownload{
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    background-color: #ff9900a2;
+    transition-duration: 0.5s;
+    font-family: 'Raleway', 'sans-serif';
+    border: 0px;
+}
+
+.btnDownload:hover {
+    transition-duration: 0.5s;
+    box-shadow: 0 1px 30px rgba(255, 164, 36,);
+    box-shadow: 0 1px 18px #ffa424;
+    background-color: #ec8800;
+    transform: translateY(-2%);
+}
+
+.btnDownload a{
+    text-decoration: none;
+    color: #fff;
+}
+
+/* LICENSE BANNER*/
+.licences-banner
+{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.26), rgba(0, 0, 0, 0.438)), url('../IMG/Licencias_DeliVal.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 10px 0px 20px 3px rgba(0, 0, 0, 0.1);
+    word-wrap: break-word;
+    height: auto;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 15%;
+    padding-bottom: 15%;
+}
+
+/* LICENCES */
+#licenses
+{
+    margin: 0;
+    padding: 0;
+}
+.cards
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    margin-top: 8%;
+    margin-bottom: 10rem;
+}
+
+.cards .license.active
+{
+    background: #4e54c8; 
+background: -webkit-linear-gradient(to right, #8f94fb, #4e54c8); 
+background: linear-gradient(to right, #8f94fb, #4e54c8); 
+color: white;
+display: flex;
+align-items: center;
+transform: scale(1,1);
+text-align: center;
+z-index: 1;
+box-shadow: 0px 8px 14px 1px rgba(0, 0, 0, 0.38);
+border-radius: 6px;
+}
+
+.license ul{
+    margin: 2.6rem;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.license ul li{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 1rem 0;
+}
+
+.license .pack 
+{
+    font-size: 5vh;
+    font-family: poppins;
+}
+
+.active .pack 
+{
+    font-size: 7vh;
+    font-family: poppins;
+}
+
+#premium
+{
+    font-size: 3rem;
+    color: #ffff;
+    padding-bottom: 2rem;
+    font-family: 'Raleway', sans-serif;
+}
+
+.shadow
+{ 
+    box-shadow: 0px 8px 14px 1px rgba(0, 0, 0, 0.38);
+    border-radius: 6px;
+}
+
+#Basic
+{
+    font-size: 3rem;
+    padding-bottom: 2rem;
+    font-family: 'Raleway', sans-serif;
+}
+
+#Master
+{
+    font-size: 3rem;
+    padding-bottom: 2rem;
+    font-family: 'Raleway', sans-serif;
+}
+
+.active .bottom-bar 
+{
+    border-bottom: 2px solid rgba(255, 255, 255, 0.651);
+    font-family: poppins;
+}
+
+.shadow .bottom-bar 
+{
+    border-bottom: 2px solid rgba(0, 0, 0, 0.377);
+    font-family: poppins;
+}
+
+.active #comprarBtn 
+{
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    background-color: #ff9800;
+    border: 1px solid #ec8800;
+    border-right: #ec8800;
+    border-left: #ec8800;
+    backdrop-filter: blur(10px);
+    transition-duration: 0.5s;
+    font-family: 'Raleway', 'sans-serif';
+}
+
+.active #comprarBtn:hover {
+    transition-duration: 0.5s;
+    box-shadow: 0 1px 30px rgba(255, 164, 36,);
+    box-shadow: 0 1px 18px #ffa424;
+}
+
+.shadow #comprarBtn 
+{
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    background-color: #4e54c8;
+    border: 1px solid #4e54c8;
+    border-right: #4e54c8;
+    border-left: #4e54c8;
+    backdrop-filter: blur(10px);
+    transition-duration: 0.5s;
+    font-family: 'Raleway', 'sans-serif';
+}
+
+.shadow #comprarBtn:hover {
+    transition-duration: 0.5s;
+    box-shadow: 0 1px 30px rgba(78, 84, 200, 0.651);
+    box-shadow: 0 1px 18px #8f94fb;
+}
+
+.license, .license.active
+{
+    transition-duration: 0.6s;
+}
+
+.license.active:hover
+{
+    transition-duration: 0.6s;
+    transform: translateY(-3%);
+}
+
+.license:hover{
+    transition-duration: 0.6s;
+    transform: translateY(-2%);
+}
+
+.btn
+{
+    border: 0px; /*JUST TO ERASE THE UGLY BORDER*/
+}
+
+/*REQUIREMENTS CARDS*/
+.requirement-card
+{
+    background:#8a629e;
+    line-height: 20px;
+    font-size: 2em;
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+    color: rgba(250, 250, 250, 0.589);
+    transition-duration: 0.7s;
+}
+
+.requirement-card h2,p,b,i{
+    z-index: 2;
+    position: relative;
+}
+
+.gears-icon
+{
+    background: #ff9800;
+    border-radius: 5px;
+    width: 46px;
+    height: 45px;
+}
+
+.requirement-card::before
+{
+    content: '';
+    position: absolute;
+    width: 101%;
+    height: 101%;
+    top: 0;
+    left:0;
+    right: 0;
+    bottom: 0;
+    background: #ffa424;
+    filter: blur(8px);
+    animation: rotate 8s linear infinite;
+    border-radius: 16px;
+}
+.requirement-card:hover
+{
+    text-shadow: 0px -0.5px 1px #fffffff1;
+    box-shadow: 0px 8px 14px 1px rgba(0, 0, 0, 0.48);
+    transform: scale(1.02);
+    transition-duration: 0.7s;
+}
+
+@keyframes rotate {
+    from 
+    {
+        transform: rotate(0deg);
+    }
+    to
+    {
+        transform: rotate(360deg);
+    }
+}
+
+.requirement-card::after
+{
+    content: '';
+    position: absolute;
+    background: #8a629e;
+    inset: 6px;
+    border-radius: 15px;
+}
+
+/* FOOTER */
+
+#footer-top {
+    background-color: #8a629e;
+    font-family: 'DM Sans', 'sans-serif';
+}
+
+#footer-bottom {
+    background-color: #6c487e;
+    font-family: poppins;
+}
+
+#footer-top button {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: #ff9800;
+    border: 2px solid #ec8800;
+    border-right: #ec8800;
+    border-left: #ec8800;
+    backdrop-filter: blur(10px);
+    transition-duration: 0.6s;
+    overflow: hidden;
+}
+
+#footer-top button:hover {
+    transition-duration: 0.6s;
+    transform: translateY(-10px);
+    box-shadow: 0 1px 30px #ffa424;
+}
+
+#footer-top button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50px;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: skew(45deg) translateX(150px);
+    transition-duration: 0.6s;
+}
+
+#footer-top button:hover::before {
+    transform: skewX(45deg) translateX(-150px);
+}
+
+
+/* MEDIA QUERYS FOR LICENCES CARDS*/
+
+@media screen and (min-width: 992px) and (max-width: 1400px){
+    .active .pack{
+        font-size: 6vh;
+    }
+    .shadow .pack 
+{
+    font-size: 5vh;
+    font-family: poppins;
+}
+}
+
+@media screen and (min-width: 425px) and (max-width: 992px){
+    .cards
+    {
+        display: flex;
+        flex-direction: column;
+    }
+    .shadow .pack 
+{
+    font-size: 6.4vh;
+    font-family: poppins;
+}
+}
+
+@media screen and (min-width: 0px) and (max-width: 320px){
+    .active .pack 
+{
+    font-size: 5vh;
+    font-family: poppins;
+}
+}
+
+/* LOADING ANIMATION */
+#pre-loader
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    min-width: 100%;
+    background-color: #fff;
+    position: fixed;
+    z-index: 99999;
+}
+
+.loader
+{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(45deg,transparent,transparent 40%, #ec8800);
+    animation: loadingAnimation 1.5s linear infinite;
+    z-index: 1;
+}
+
+@keyframes loadingAnimation {
+    0%
+    {
+        transform: rotate(0deg);
+    }
+    100%
+    {
+        transform: rotate(360deg);
+    }
+
+}
+
+.loader::before
+{
+    content: '';
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    border-radius: 50%;
+    background: #fff;
+    z-index: 1000;
+    z-index: 1;
+}
+
+.loader::after
+{
+    content: '';
+    position: relative;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    border-radius: 50%;
+    background: #fff;
+    background: linear-gradient(45deg,transparent,transparent 40%, #ec8800);
+    z-index: 1000;
+    filter: blur(30px);
+}
+
+#pre-loader img{
+    width: 180px;
+    height: 180px;
+    z-index: 12;
+}
+
+/* ACCORDION STYLES*/
+.accordion-button
+{
+    background: #8a629e;
+    color: #fff;
+}
+
+.accordion-button.colapsed::after
+{
+    color: white;
+}

@@ -1,0 +1,102 @@
+<!Doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>&copy; DeliVal - Contact us</title>
+    <link rel="shortcut icon" href="../IMG/Logo_DeliVal.png" type="image/x-icon">
+    <link href="../Boostrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="stylesheet" href="../CSS/contact-us-style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js">
+    </script>
+    <script src="../JS/main.js" defer></script>
+    <script src="../JS/navPages.js" defer></script>
+    <script src="../JS/footer.js" defer></script>
+</head>
+
+<body>
+    <div id="pre-loader">
+        <img src="../IMG/Logo_DeliVal.png" class="img-fluid">
+        <div class="loader"></div>
+    </div>
+
+    <div id="nav"></div>
+
+    <section id="MainPicContactus" class="min-vh-100 d-flex align-items-center text-center">
+        <div class="container">
+            <div class="row">
+                <a href="../../../Index.html"></a>
+                <div class="col-12">
+                    <h1 class="display-4 text-uppercase text-white fw-semibold">
+                        Contact us</h1>
+                    <h5 class="text-white mt-2 mb-4" style="font-size: 1.5rem;">Do you have any doubt?
+                    </h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding mb-5 mt-5">
+        <div class="container">
+            <div class="row mt-3">
+                <div class="col-12 text-center">
+                    <div class="section-title">
+                        <h1 class="display-4 fw-semibold">Complete the form</h1>
+                        <hr>
+                        <p>Share with us any questions you have, we will soon corroborate your question.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row mt-4">
+                    <div class="col-lg-12 col-md-12">
+                        <form class="mt-5 mb-5" id="form">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name:</label><br>
+                                <input type="text" id="name" placeholder=" Type your name" autocapitalize="words"
+                                    required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email:</label><br>
+                                <input type="email" id="email" placeholder=" Type your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="msg" class="form-label">Message or Opinion:</label><br>
+                                <textarea id="msg" rows="5" required></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <button type="submit" class="text-light mb-5" id="Enviarbtn">Send</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="../Boostrap/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-element-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.19/dist/sweetalert2.all.min.js"></script>
+    <script src="../JS/email.js"></script>
+    <script src="../JS/cargarNavPages.js"></script>
+    <script src="../JS/cargarFooter.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+</body>
+<script>
+    setTimeout(function()
+    {
+        $('#pre-loader').fadeToggle();
+    }, 900);
+
+    window.onload = function()
+    {
+        document.getElementById("changeLan").href = '../../contact-us.html';
+    }
+</script>
+</html>
